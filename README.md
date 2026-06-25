@@ -41,6 +41,11 @@
 | --- | --- |
 | Frontend | [바로가기](https://github.com/SeoDongWi/healthfit-frontend) |
 | Backend | [바로가기](https://github.com/SeoDongWi/healthfit-backend) |
+
+**[시연영상 바로가기]**
+| 구분 | Repository |
+| --- | --- |
+| YOUTUBE | [바로가기](https://youtu.be/SmkAQmLdLe4) |
 <br />
 
 ---
